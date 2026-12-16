@@ -37,3 +37,5 @@ Visitors write a message on the Contact page; the backend (`POST /api/contact`) 
 - OpenWeather's terms may require attribution depending on your plan. Check your plan before going public and add it if required.
 
 See `docs/ARCHITECTURE.md` and `docs/API_CONTRACT.md`.
+
+https://roadmap.sh/projects/weather-api-wrapper-service
